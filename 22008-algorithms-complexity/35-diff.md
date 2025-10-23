@@ -81,4 +81,4 @@ If the minimum edit sequence has length $D$, when we reach the bottom right of t
 
 This algorithm uses a greedy strategy - always take a diagonal edge. 
 
-The new complexity is $\Theta(\min(m,n)D$, where $D$ is the number of edits.
+The new complexity is $\Theta(\min(m,n)D)$, where $D$ is the number of edits.

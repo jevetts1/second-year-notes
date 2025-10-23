@@ -27,7 +27,7 @@ Suppose there are $n$ vertices $1,..,n$. Define $\delta$ with three arguments $\
 
 The new recurrence:
 
-$$\delta(i,j,k) = \min(\delta(i,j,k-1), \delta(i,j,k-1) + \delta(k,j,k-1)$$
+$$\delta(i,j,k) = \min(\delta(i,j,k-1), \delta(i,k,k-1) + \delta(k,j,k-1))$$
 
 Since the third argument gets smaller each recursion, it terminates at $k=0$.
 

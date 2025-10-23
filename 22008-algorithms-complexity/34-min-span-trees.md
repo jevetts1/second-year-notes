@@ -26,6 +26,6 @@ Steps:
 
 In one loop body execution, we add edge $e$ to $T$. If $T'$ is the MST, then if $T'$ does contain $e$, then the loop invariant holds. If it doesn't contain $e$:
 - adding $e$ must create a cycle
-- $e'$ is the highest weight edge in the cycle that is not $e$.
+- $e'$ is the highest weight edge in the cycle that is not $e$. This is because the algorithm is greedy and adds lowest weights first.
 - $e'$ must be at least as high as that of $e$. This is because we added $e'$ to $T'$ during its creation (it is an MST).
 - Remove $e'$ from $T \cup \set{e}$ to break the cycle, leaving us with an MST.
